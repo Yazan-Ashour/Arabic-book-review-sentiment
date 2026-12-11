@@ -8,6 +8,7 @@ from src import config
 from src.error_analysis import build_error_frame, sample_path
 from src.explain import explain
 from src.predict import SentimentPredictor
+from src.hub import ensure_model
 
 LABEL_ORDER = ["negative", "neutral", "positive"]
 LOW_CONFIDENCE = 0.6
@@ -63,9 +64,10 @@ textarea { direction: rtl; text-align: right; font-size: 1.1rem; }
 """
 
 
-@st.cache_resource(show_spinner="Loading model...")
+@st.cache_resource(show_spinner="Loading model (the first start downloads about 600 MB)...")
 def load_predictor():
-    """Load the fine-tuned model once per server process."""
+    """Download the model if needed and load it once per server process."""
+    ensure_model(config.BEST_MODEL)
     return SentimentPredictor("labr")
 
 

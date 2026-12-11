@@ -88,3 +88,5 @@ ERROR_MIN_PER_PAIR = 3
 SHORT_TEXT_WORDS = 5
 HIGH_CONFIDENCE = 0.9
 ERROR_TAGS = ["ambiguous", "label_noise", "dialect", "very_short", "sarcasm_negation", "model_error", "other"]
+
+HUB_REPO = "Yazan-Ashour/arabic-book-review-sentiment"
