@@ -20,6 +20,7 @@ arabic-clf-starter/
 │   ├── predictions/          # saved test predictions
 │   ├── error_analysis/       # tagged error sample and summary
 │   └── retrain/              # validation records of the saved checkpoints (see section 5)
+├── app.py                    # Streamlit demo
 ├── DECISION_LOG.md           # every decision with its evidence
 ├── requirements.txt
 └── README.md
@@ -177,7 +178,7 @@ CPU measurements on an AMD Ryzen 7 5800H (PyTorch 2.15, 8 threads, Windows): lat
 
 Finetuning buys +0.03 to +0.05 macro-F1 (and between -0.9 and +1.9 points of accuracy) for about 26-30x the latency, about 100x lower throughput and 15-22x the size. The baseline's training time is the classifier fit only; it excludes TF-IDF vectorization and the grid search. MARBERT has the most parameters but is the fastest transformer, because most of its extra parameters are embeddings and its tokenizer produces shorter sequences.
 
-**Trained models:** [download MARBERT, AraBERT and CAMeLBERT weights](TBD). Extract each into `models/marbert/`, `models/arabert/` and `models/camelbert/`. The baseline is `models/baseline/labr_baseline.joblib`.
+**Trained models:** [Hugging Face Hub repository](https://huggingface.co/Yazan-Ashour/arabic-book-review-sentiment) with the folders `marbert/`, `arabert/` and `camelbert/`. Download each folder into `models/<name>/`; the demo downloads MARBERT automatically. The baseline is `models/baseline/labr_baseline.joblib`.
 
 ## 7. Overfitting and calibration
 
@@ -249,7 +250,21 @@ python -m src.predict --file texts.txt
 
 This is a qualitative check, not a benchmark: the sentences are short and mostly unambiguous, and the real test error rate is 24.6%. Dialect sentences (Egyptian, Levantine, Gulf) were all handled correctly. Failures: an explicit "average" review, sarcasm, and a mixed review that is arguable.
 
-## 10. Limitations
+## 10. Demo
+
+A Streamlit app (`app.py`) serves the best model (MARBERT) with the same cleaning and calibrated confidence as `predict.py`.
+
+- **Analyze:** class probabilities, a switch between raw and calibrated confidence, and word-level highlighting. Each word is removed in turn and the change in the predicted class probability is shown. This is a rough guide, not SHAP or LIME. A gallery of hard cases (sarcasm, mixed reviews, label problems) shows the model's limits.
+- **Error explorer:** browse the 1,473 misclassified test reviews, filter by error type and confidence, and see the manual tags from the error analysis.
+
+```bash
+streamlit run app.py
+```
+
+![Analyze tab](results/figures/demo_analyze.png)
+![Error explorer tab](results/figures/demo_explorer.png)
+
+## 11. Limitations
 
 - **Label quality.** Labels come from star ratings, and 3 star reviews are often clearly positive or negative in text. This caps achievable scores (neutral F1 stays near 0.43-0.45) and makes the test labels noisy. Error analysis findings come from a 34-row sample tagged by one annotator.
 - **One saved seed per model.** Test results use a single seed 42 checkpoint per model, so small gaps between models (MARBERT vs AraBERT) are not established. The saved AraBERT checkpoint is about 0.010 below its own three seed validation mean.
@@ -261,7 +276,7 @@ This is a qualitative check, not a benchmark: the sentences are short and mostly
 - **Cost measurements** come from one CPU (Ryzen 7 5800H); the baseline's training time excludes vectorization and the search. Training times are means of the three original runs on a Kaggle T4.
 - **Retrained checkpoints.** The saved checkpoints are a retrain of the original seed 42 models, whose files were lost.
 
-## 11. Reproducing the experiments
+## 12. Reproducing the experiments
 
 | Step | Command or notebook |
 |---|---|
