@@ -1,0 +1,23 @@
+{
+  "temperature": 2.3999,
+  "validation_before": {
+    "ece": 0.1782,
+    "nll": 0.9307,
+    "mean_confidence": 0.9377
+  },
+  "validation_after": {
+    "ece": 0.0391,
+    "nll": 0.6305,
+    "mean_confidence": 0.7732
+  },
+  "test_before": {
+    "ece": 0.1804,
+    "nll": 0.9448,
+    "mean_confidence": 0.9344
+  },
+  "test_after": {
+    "ece": 0.0371,
+    "nll": 0.6394,
+    "mean_confidence": 0.7703
+  }
+}

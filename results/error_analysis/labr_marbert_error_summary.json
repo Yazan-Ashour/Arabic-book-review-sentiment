@@ -1,0 +1,18 @@
+{
+  "model": "marbert",
+  "n_test": 5990,
+  "n_errors": 1473,
+  "error_rate": 0.2459,
+  "pair_counts": {
+    "neutral -> positive": 537,
+    "positive -> neutral": 423,
+    "negative -> neutral": 218,
+    "neutral -> negative": 131,
+    "negative -> positive": 105,
+    "positive -> negative": 59
+  },
+  "share_short": 0.0686,
+  "share_dialect_markers": 0.1568,
+  "share_high_confidence": 0.6395,
+  "sample_size": 34
+}

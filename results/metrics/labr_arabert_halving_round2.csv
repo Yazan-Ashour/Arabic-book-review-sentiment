@@ -1,0 +1,5 @@
+alpha,learning_rate,batch_size,seed,level,fraction,epochs,max_length,best_macro_f1,best_accuracy,best_epoch,train_seconds,peak_gpu_mb
+0.5,3e-05,16,42,light,0.6,2,256,0.6405,0.7509,2.0,353.0,3395.2
+0.5,2e-05,16,42,light,0.6,2,256,0.6447,0.7561,2.0,346.5,3395.2
+0.5,5e-05,16,42,light,0.6,2,256,0.6387,0.7497,2.0,351.5,3395.2
+0.5,3e-05,32,42,light,0.6,2,256,0.6416,0.7534,2.0,259.0,4996.3

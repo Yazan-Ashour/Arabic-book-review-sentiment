@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+data/raw/
+data/processed/
+models/arabert/
+models/camelbert/
+models/marbert/
+retrain/
+requirements_frozen.txt
+*.zip
+.env

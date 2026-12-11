@@ -1,0 +1,22 @@
+{
+  "best_macro_f1": 0.6519,
+  "best_accuracy": 0.7541,
+  "best_epoch": 5.0,
+  "train_seconds": 1695.3,
+  "peak_gpu_mb": 3395.2,
+  "validation_per_class_f1": [
+    0.6319,
+    0.4592,
+    0.8647
+  ],
+  "params": {
+    "alpha": 0.5,
+    "learning_rate": 2e-05,
+    "batch_size": 16,
+    "seed": 43,
+    "level": "light",
+    "fraction": 1.0,
+    "epochs": 6,
+    "max_length": 256
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "dataset": "labr",
+  "seed": 42,
+  "max_samples": 60000,
+  "label2id": {
+    "negative": 0,
+    "neutral": 1,
+    "positive": 2
+  },
+  "dedupe": {
+    "rows_before": 63257,
+    "conflicting_texts": 69,
+    "exact_duplicates": 2903,
+    "rows_after": 59900
+  },
+  "sizes": {
+    "train": 47920,
+    "validation": 5990,
+    "test": 5990
+  },
+  "class_counts": {
+    "train": {
+      "positive": 32321,
+      "neutral": 9308,
+      "negative": 6291
+    },
+    "validation": {
+      "positive": 4040,
+      "neutral": 1164,
+      "negative": 786
+    },
+    "test": {
+      "positive": 4040,
+      "neutral": 1163,
+      "negative": 787
+    }
+  }
+}

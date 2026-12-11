@@ -1,0 +1,16 @@
+{
+  "model": "marbert",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "macro_f1_per_seed": [
+    0.6501,
+    0.6475,
+    0.6493
+  ],
+  "macro_f1_mean": 0.649,
+  "macro_f1_std": 0.0013,
+  "train_seconds_mean": 1275.2
+}

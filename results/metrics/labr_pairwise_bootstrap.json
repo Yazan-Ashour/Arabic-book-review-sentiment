@@ -1,0 +1,20 @@
+{
+  "marbert_vs_arabert": {
+    "mean_difference": 0.0049,
+    "ci_95_low": -0.0096,
+    "ci_95_high": 0.0198,
+    "p_value": 0.255
+  },
+  "marbert_vs_camelbert": {
+    "mean_difference": 0.0172,
+    "ci_95_low": 0.0021,
+    "ci_95_high": 0.0327,
+    "p_value": 0.015
+  },
+  "arabert_vs_camelbert": {
+    "mean_difference": 0.0124,
+    "ci_95_low": 0.0008,
+    "ci_95_high": 0.0241,
+    "p_value": 0.018
+  }
+}

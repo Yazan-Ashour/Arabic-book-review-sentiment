@@ -1,0 +1,5 @@
+model,accuracy,macro_f1,f1_negative,f1_neutral,f1_positive
+baseline,0.7354,0.5979,0.5711,0.3723,0.8504
+arabert,0.7267,0.6411,0.6358,0.449,0.8385
+camelbert,0.7371,0.6291,0.6135,0.4224,0.8515
+marbert,0.7541,0.6461,0.644,0.4306,0.8636

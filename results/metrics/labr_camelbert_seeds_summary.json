@@ -1,0 +1,16 @@
+{
+  "model": "camelbert",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "macro_f1_per_seed": [
+    0.6265,
+    0.6164,
+    0.6287
+  ],
+  "macro_f1_mean": 0.6239,
+  "macro_f1_std": 0.0066,
+  "train_seconds_mean": 1455.6
+}

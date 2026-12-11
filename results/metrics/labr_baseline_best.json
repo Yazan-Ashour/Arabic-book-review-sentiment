@@ -1,0 +1,32 @@
+{
+  "dataset": "labr",
+  "preprocessing_level": "full",
+  "feature_params": {
+    "char_ngram": [
+      2,
+      5
+    ],
+    "min_df": 2,
+    "sublinear_tf": true,
+    "word_ngram": [
+      1,
+      2
+    ]
+  },
+  "model_params": {
+    "C": 0.1,
+    "class_weight": "balanced",
+    "model": "linear_svm"
+  },
+  "validation": {
+    "accuracy": 0.7314,
+    "macro_f1": 0.593
+  },
+  "validation_per_class_f1": [
+    0.5725,
+    0.3552,
+    0.8512
+  ],
+  "fit_seconds": 5.14,
+  "n_trials": 24
+}

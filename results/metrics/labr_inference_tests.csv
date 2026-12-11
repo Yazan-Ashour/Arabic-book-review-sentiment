@@ -1,0 +1,17 @@
+﻿category,text,expected,predicted,confidence,correct
+MSA,رواية رائعة بأسلوب سلس وشخصيات عميقة، أنصح بقراءتها بشدة.,positive,positive,0.6904,True
+MSA,كتاب ممل ومكرر، ولم أستفد منه شيئا وندمت على شرائه.,negative,negative,0.8989,True
+MSA,الكتاب متوسط المستوى، فيه فصول جيدة وأخرى ضعيفة.,neutral,negative,0.8737,False
+Egyptian,الكتاب ده تحفة بجد، قريته في يومين ومقدرتش أسيبه.,positive,positive,0.8419,True
+Egyptian,مش عاجبني خالص، الحوار تقيل والأحداث بطيئة جدا.,negative,negative,0.9007,True
+Levantine,كتير حلوة هالرواية، الأسلوب مشوق وخلصتها بنفس واحد.,positive,positive,0.8493,True
+Levantine,ما عجبتني أبدا، كتير مملة وما في فيها شي جديد.,negative,negative,0.9002,True
+Gulf,وايد حلوة القصة، مره استمتعت فيها وأنصح كل واحد يقراها.,positive,positive,0.7917,True
+Gulf,ما عجبني الكتاب، ممل وايد وما قدرت أخلصه.,negative,negative,0.8984,True
+Negation,ليست رواية سيئة على الإطلاق، بل أعجبتني كثيرا.,positive,positive,0.5173,True
+Sarcasm,يا سلام، كتاب رائع فعلا، نمت بعد عشر دقائق من بدايته!,negative,positive,0.8668,False
+Very short,ممتاز,positive,positive,0.8187,True
+Very short,سيء جدا,negative,negative,0.8862,True
+Mixed,الفكرة ممتازة لكن التنفيذ مخيب للآمال والنهاية ضعيفة.,neutral,negative,0.5482,False
+MSA, حلو بس مش احسن اشي,neutral,neutral,0.697,True
+MSA, رواية قصيرة تحكي الواقع الفلسطيني الاليم بفترة الهجرة للكويت ومحاولة البحث عن الخلاص ، فترة الضياع بصحراء العراق ، والدليل الهارب ، فساد رجال الحدود .مرحلة من مراحل كثيرة للواقع الفلسطيني المليء بالمراحل الصعبة والحياة الاليمة تسلسل الاحداث رائع وكذلك وصف الشخصيات ، ونهاية متوقعة اليمة متناسبة مع احداث الرواية ككل انصح بقراءتها :) ,positive,positive,0.8268,True

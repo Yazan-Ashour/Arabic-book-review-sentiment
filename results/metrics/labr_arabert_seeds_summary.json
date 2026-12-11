@@ -1,0 +1,16 @@
+{
+  "model": "arabert",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "macro_f1_per_seed": [
+    0.6511,
+    0.6519,
+    0.6444
+  ],
+  "macro_f1_mean": 0.6491,
+  "macro_f1_std": 0.0041,
+  "train_seconds_mean": 1506.9
+}

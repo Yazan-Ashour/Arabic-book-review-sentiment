@@ -1,0 +1,6 @@
+﻿error_type,stratified,top_confidence,All
+ambiguous,4,1,5
+label_noise,15,9,24
+model_error,4,0,4
+other,1,0,1
+All,24,10,34

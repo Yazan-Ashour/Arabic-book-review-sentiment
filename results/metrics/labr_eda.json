@@ -1,0 +1,42 @@
+{
+  "dataset": "labr",
+  "n_samples": 59900,
+  "class_counts": {
+    "positive": 40401,
+    "neutral": 11635,
+    "negative": 7864
+  },
+  "imbalance_ratio": 5.14,
+  "char_length": {
+    "count": 59900.0,
+    "mean": 346.5,
+    "std": 597.8,
+    "min": 2.0,
+    "25%": 78.0,
+    "50%": 177.0,
+    "75%": 377.0,
+    "max": 19088.0
+  },
+  "word_length": {
+    "count": 59900.0,
+    "mean": 64.3,
+    "std": 110.0,
+    "min": 1.0,
+    "25%": 14.0,
+    "50%": 33.0,
+    "75%": 70.0,
+    "max": 3419.0
+  },
+  "dedupe": {
+    "rows_before": 63257,
+    "conflicting_texts": 69,
+    "exact_duplicates": 2903,
+    "rows_after": 59900
+  },
+  "dialect_marker_share_heuristic": 0.1623,
+  "dialect_marker_breakdown": {
+    "egyptian": 1894,
+    "gulf": 1120,
+    "levantine": 231
+  }
+}

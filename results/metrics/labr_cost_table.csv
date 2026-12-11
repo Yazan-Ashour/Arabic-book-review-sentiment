@@ -1,0 +1,5 @@
+model,test_macro_f1,train_seconds,parameters_m,size_mb,latency_ms_median,throughput_texts_per_s,cpu_threads
+baseline,0.5979,5.14,,27.8,2.3,1274.8,8
+arabert,0.6411,1506.9,135.2,518.2,69.0,12.0,8
+camelbert,0.6291,1455.6,109.1,417.2,64.0,11.8,8
+marbert,0.6461,1275.2,162.8,624.8,60.9,12.5,8

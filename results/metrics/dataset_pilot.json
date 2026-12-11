@@ -1,0 +1,69 @@
+[
+  {
+    "dataset": "sanad",
+    "n_classes": 7,
+    "n_samples_after_dedupe": 63985,
+    "imbalance_ratio": 1.57,
+    "class_counts": {
+      "medical": 10200,
+      "tech": 10200,
+      "finance": 10199,
+      "politics": 10199,
+      "sports": 10199,
+      "culture": 6495,
+      "religion": 6493
+    },
+    "dedupe": {
+      "rows_before": 64000,
+      "conflicting_texts": 0,
+      "exact_duplicates": 15,
+      "rows_after": 63985
+    },
+    "pilot_accuracy": 0.975,
+    "pilot_macro_f1": 0.9739,
+    "eligible": true,
+    "has_headroom": false
+  },
+  {
+    "dataset": "hard",
+    "n_classes": 3,
+    "n_samples_after_dedupe": 399179,
+    "imbalance_ratio": 5.14,
+    "class_counts": {
+      "positive": 267715,
+      "neutral": 79374,
+      "negative": 52090
+    },
+    "dedupe": {
+      "rows_before": 409562,
+      "conflicting_texts": 85,
+      "exact_duplicates": 9879,
+      "rows_after": 399179
+    },
+    "pilot_accuracy": 0.85,
+    "pilot_macro_f1": 0.7849,
+    "eligible": true,
+    "has_headroom": true
+  },
+  {
+    "dataset": "labr",
+    "n_classes": 3,
+    "n_samples_after_dedupe": 59900,
+    "imbalance_ratio": 5.14,
+    "class_counts": {
+      "positive": 40401,
+      "neutral": 11635,
+      "negative": 7864
+    },
+    "dedupe": {
+      "rows_before": 63257,
+      "conflicting_texts": 69,
+      "exact_duplicates": 2903,
+      "rows_after": 59900
+    },
+    "pilot_accuracy": 0.6943,
+    "pilot_macro_f1": 0.5779,
+    "eligible": true,
+    "has_headroom": true
+  }
+]
